@@ -1,0 +1,6 @@
+name: Database
+main: andrewkydev\Database\Loader
+version: 0.1.0
+api: [5.36.0]
+description: "Database plugin with PDO + ORM for PMMP"
+author: andrewkydev
